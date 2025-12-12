@@ -1,0 +1,9 @@
+{
+  "name": "BeachShare",
+  "description": "A circular economy platform connecting unused household items with beach facilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
